@@ -66,6 +66,7 @@ export interface DocumentLie {
 export interface AffaireDataImport {
     idJaxformsDemande: string
     numeroJaxformsDemande: string
+    statusJaxformsDemande: string
     nomAffaire: string
     descriptionAffaire: string
     infoFacturation: string

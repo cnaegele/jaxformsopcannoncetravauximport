@@ -232,6 +232,7 @@ const callerInformation = ref<UserInfo | null | undefined>(null)
 
 const statusItems = ref<StatusItem[]>([
   { id: 40, text: 'traité' },
+  { id: 50, text: 'refusé' },
   { id: 0, text: 'tous' }
 ])
 
